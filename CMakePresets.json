@@ -1,0 +1,16 @@
+{
+  "version": 4,
+  "configurePresets": [
+    {
+      "name": "lleng",
+      "displayName": "LLEng Preset",
+      "description": "Preset to use with the Language Learning Engine library",
+      "binaryDir": "${sourceDir}/build",
+      "installDir": "${sourceDir}/install",
+      "cacheVariables": {
+        "CMAKE_C_STANDARD": "23",
+        "CMAKE_PREFIX_PATH": "${sourceDir}/install"
+      }
+    }
+  ]
+}
